@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CO2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link href="https://fonts.cdnfonts.com/css/satoshi" rel="stylesheet">
+</head>
+
+<body>
+    <h1>301. Fizikas kabineta CO2 līmenis</h1>
+
+    <div id="line1">
+        <div id="current">
+            <h3>CO2 līmenis šajā brīdī:</h3>
+            <h1 id="current_position">{{ latest_co2 }}</h1>
+        </div>
+        <div class="{{ color_class }}">
+            <h3>Statuss:</h3>
+            <h1 id="current_position">{{ status }}</h1>
+        </div>
+    </div>
+
+    <h2>Pēdējie dati</h2>
+    <div id="line2">
+        <div id="history">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Datums</th>
+                        <th>CO2 līmenis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for element in history %}
+                    <tr>
+                        <td>{{ element.day }}</td>
+                        <td>{{ element.co2 }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>            
+        </div>
+
+        <div id="graph-container">
+            <img src="{{ url_for('static', filename='co2_graph.png') }}" alt="CO2 Graph">
+        </div>
+    </div>
+
+</body>
+</html>

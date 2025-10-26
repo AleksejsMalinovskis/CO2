@@ -1,0 +1,122 @@
+body {
+    background-color: #161621;
+    font-family: 'Satoshi';
+    width: 70%;
+    padding-bottom: 100px;
+    justify-self: center;
+}
+
+h1 {
+    justify-self: center;
+    font-weight: 900;
+    font-size: clamp(1rem, 4vw, 2rem);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: #e9eaee;
+}
+
+h3 {
+    font-weight: 500;
+    font-size: clamp(0.8rem, 1.2vw, 1.2vw);
+    color: #ffffffb3;
+}
+
+#line1 {
+    display: flex;
+}
+
+#current {
+    background: linear-gradient(145deg, #12121e, #161621);
+    border-radius: 20px;
+    padding: 20px;
+    justify-items: center;
+    width: 25%;
+    box-shadow:  24px 24px 64px #05050f, -24px -24px 64px #20202e;
+    margin-right: 10px;
+}
+
+.red-bg{
+    background: linear-gradient(145deg, #de0808, #d14b08);
+    border-radius: 20px;
+    padding: 20px;
+    justify-items: center;
+    width: 70%;
+    box-shadow:  0px 24px 64px #e505053b;
+    margin-left: 10px;
+}
+
+.green-bg{
+    background: linear-gradient(145deg, #06c218, #d1ce08);
+    border-radius: 20px;
+    padding: 20px;
+    justify-items: center;
+    width: 70%;
+    box-shadow:  0px 24px 64px #09e5053b;
+    margin-left: 10px;
+}
+
+#current_position {
+    font-weight: 900;
+    font-size: clamp(0.5rem, 4vw, 3rem);
+    color: #ffffff;
+    text-shadow: 0px 8px 36px rgba(255, 255, 255, 0.349);
+    margin-top: -30px;
+    margin-bottom: -10px;
+}
+
+h2 {
+    font-weight: 700;
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: #e9eaee;
+}
+
+#line2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+#history {
+    flex: 1;
+}
+
+table {
+    width: 100%;
+    max-width: 500px;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 24px 24px 64px #05050f, -24px -24px 64px #20202e;
+    background: linear-gradient(145deg, #12121e, #161621);
+}
+
+th, td {
+    padding: 12px 48px;
+    text-align: center;
+    color: #e9eaee;
+}
+
+th {
+    background-color: #ffffff0d;
+}
+
+tbody tr:hover {
+    background-color: #10101b;
+}
+
+#graph-container {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+}
+
+#graph-container img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0px 24px 64px rgba(0, 0, 0, 0.5);
+}
